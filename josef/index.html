@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOSEF – Bibeläventyr i rymden</title>
+<link rel="alternate" type="application/rss+xml" title="JOSEF – Bibeläventyr i rymden" href="feed.xml">
+<style>
+  body{margin:0;background:#0d1117;color:#e6edf3;font:16px/1.6 system-ui,-apple-system,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+  img{width:100%;max-width:360px;border-radius:8px;display:block}
+  h1{font-size:1.6rem;margin:24px 0 8px}
+  p{color:#c9d1d9}
+  ol{padding:0;list-style:none}
+  li{padding:12px 0;border-top:1px solid #30363d}
+  li span{display:block;font-weight:600;margin-bottom:6px}
+  audio{width:100%}
+  a{color:#7ee0c3}
+</style>
+</head>
+<body>
+<main>
+  <img src="omslag.jpg" alt="Omslag: JOSEF – Bibeläventyr i rymden">
+  <h1>JOSEF – Bibeläventyr i rymden</h1>
+  <p>Ett ljuddrama i sci-fi-tappning om Josef drömmaren, för barn och unga 7–15 år. Av Teodor Lindh &amp; Simon Väderklint.</p>
+  <p><a href="feed.xml">RSS-flöde</a></p>
+  <ol id="lista"></ol>
+</main>
+<script>
+  const lista = document.getElementById('lista');
+  for (let i = 1; i <= 10; i++) {
+    const n = String(i).padStart(2, '0');
+    const li = document.createElement('li');
+    li.innerHTML = `<span>Avsnitt ${i}</span><audio controls preload="none" src="avsnitt/josef-avsnitt-${n}.mp3"></audio>`;
+    lista.appendChild(li);
+  }
+</script>
+</body>
+</html>

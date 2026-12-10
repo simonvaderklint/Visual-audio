@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JOSEF – Bibeläventyr i rymden</title>
+    <link>https://simonvaderklint.github.io/Visual-audio/josef/</link>
+    <atom:link href="https://simonvaderklint.github.io/Visual-audio/josef/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>sv</language>
+    <copyright>© 2023 Teodor Lindh &amp; Simon Väderklint</copyright>
+    <description><![CDATA[Välkommen till ”Bibeläventyr i rymden”, en spektakulär sci-fi-produktion som tar oss på en hisnande resa genom böckernas bok. Upplev berättelsen om Josef drömmaren som du aldrig hört den förut – fylld av spänning, humor och oväntade vändningar.
+
+Följ med när Josef, en ung hebré med en extraordinär gåva att förutse framtiden i sina drömmar, dras in i en virvelvind av svartsjuka och intriger. Kommer hans fäders Gud att leda honom genom alla prövningar och mänskliga ambitioner? Kommer hans drömmar någonsin få se dagens ljus? Denna unika berättelse utforskar livets strider, förlåtelse och självupptäckt.
+
+Res genom futuristiska städer, korsa tid och rum och möt en färgstark ensemble av karaktärer som kommer få dig att skratta och hålla dig fängslad från början till slut.
+
+Denna episka ljuddramaproduktion är särskilt utformad för åldersgruppen 7-15 och tar dig med på en äventyrlig resa som inte lämnar någon oberörd. Missa inte chansen att uppleva denna unika kombination av sci-fi och biblisk berättelse – en ljudupplevelse du sent kommer att glömma.]]></description>
+    <itunes:summary>Välkommen till ”Bibeläventyr i rymden”, en spektakulär sci-fi-produktion som tar oss på en hisnande resa genom böckernas bok. Upplev berättelsen om Josef drömmaren som du aldrig hört den förut – fylld av spänning, humor och oväntade vändningar.
+
+Följ med när Josef, en ung hebré med en extraordinär gåva att förutse framtiden i sina drömmar, dras in i en virvelvind av svartsjuka och intriger. Kommer hans fäders Gud att leda honom genom alla prövningar och mänskliga ambitioner? Kommer hans drömmar någonsin få se dagens ljus? Denna unika berättelse utforskar livets strider, förlåtelse och självupptäckt.
+
+Res genom futuristiska städer, korsa tid och rum och möt en färgstark ensemble av karaktärer som kommer få dig att skratta och hålla dig fängslad från början till slut.
+
+Denna episka ljuddramaproduktion är särskilt utformad för åldersgruppen 7-15 och tar dig med på en äventyrlig resa som inte lämnar någon oberörd. Missa inte chansen att uppleva denna unika kombination av sci-fi och biblisk berättelse – en ljudupplevelse du sent kommer att glömma.</itunes:summary>
+    <itunes:author>Teodor Lindh &amp; Simon Väderklint</itunes:author>
+    <itunes:owner>
+      <itunes:name>Simon Väderklint</itunes:name>
+      <itunes:email>simon.vaderklint@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    <image>
+      <url>https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg</url>
+      <title>JOSEF – Bibeläventyr i rymden</title>
+      <link>https://simonvaderklint.github.io/Visual-audio/josef/</link>
+    </image>
+    <itunes:category text="Kids &amp; Family">
+      <itunes:category text="Stories for Kids"/>
+    </itunes:category>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Christianity"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>Avsnitt 1</title>
+      <description><![CDATA[Del 1 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 1 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-01.mp3" length="99378097" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-01</guid>
+      <pubDate>Thu, 10 Dec 2026 09:01:00 +0000</pubDate>
+      <itunes:duration>00:33:10</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 2</title>
+      <description><![CDATA[Del 2 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 2 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-02.mp3" length="62640530" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-02</guid>
+      <pubDate>Thu, 10 Dec 2026 09:02:00 +0000</pubDate>
+      <itunes:duration>00:17:52</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 3</title>
+      <description><![CDATA[Del 3 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 3 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-03.mp3" length="66515012" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-03</guid>
+      <pubDate>Thu, 10 Dec 2026 09:03:00 +0000</pubDate>
+      <itunes:duration>00:19:29</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 4</title>
+      <description><![CDATA[Del 4 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 4 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-04.mp3" length="82639877" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-04</guid>
+      <pubDate>Thu, 10 Dec 2026 09:04:00 +0000</pubDate>
+      <itunes:duration>00:26:12</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 5</title>
+      <description><![CDATA[Del 5 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 5 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-05.mp3" length="72383159" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-05</guid>
+      <pubDate>Thu, 10 Dec 2026 09:05:00 +0000</pubDate>
+      <itunes:duration>00:21:56</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 6</title>
+      <description><![CDATA[Del 6 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 6 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-06.mp3" length="66522326" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-06</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0000</pubDate>
+      <itunes:duration>00:19:29</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 7</title>
+      <description><![CDATA[Del 7 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 7 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-07.mp3" length="82327452" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-07</guid>
+      <pubDate>Thu, 10 Dec 2026 09:07:00 +0000</pubDate>
+      <itunes:duration>00:26:04</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 8</title>
+      <description><![CDATA[Del 8 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 8 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-08.mp3" length="74004840" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-08</guid>
+      <pubDate>Thu, 10 Dec 2026 09:08:00 +0000</pubDate>
+      <itunes:duration>00:22:36</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 9</title>
+      <description><![CDATA[Del 9 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 9 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-09.mp3" length="78084122" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-09</guid>
+      <pubDate>Thu, 10 Dec 2026 09:09:00 +0000</pubDate>
+      <itunes:duration>00:24:18</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+    <item>
+      <title>Avsnitt 10</title>
+      <description><![CDATA[Del 10 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.]]></description>
+      <itunes:summary>Del 10 av 10 i ljuddramat JOSEF – Bibeläventyr i rymden. Ett sci-fi-äventyr om Josef drömmaren för barn och unga 7–15 år.</itunes:summary>
+      <enclosure url="https://simonvaderklint.github.io/Visual-audio/josef/avsnitt/josef-avsnitt-10.mp3" length="75105118" type="audio/mpeg"/>
+      <guid isPermaLink="false">josef-bibelaventyr-i-rymden-avsnitt-10</guid>
+      <pubDate>Thu, 10 Dec 2026 09:10:00 +0000</pubDate>
+      <itunes:duration>00:23:04</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://simonvaderklint.github.io/Visual-audio/josef/omslag.jpg"/>
+    </item>
+  </channel>
+</rss>
